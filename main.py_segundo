@@ -1,0 +1,20 @@
+limite = 5
+contador = 0
+while contador < limite:
+    meme_dict = {
+                "cringe": "Algo vergonhoso ou constrangedor",
+                "stalkear": "Investigar a vida de alguém online",
+                "biscoitar":  "postar algo apenas para chamar a atenção",
+                "hater":  "pessoa que está constantemente criticando os outros",
+                "vlw":  "abreviação da palavra 'valeu'",
+                "vdd": "abreviação da palavra 'verdade'",
+                "gag": "chocado",
+                "gag de la gag": "super chocado"
+                }
+    word = input("Digite uma palavra moderna que você não entende (escreva todo a palavra em letras minusculas): ")
+    if word in meme_dict.keys():
+        print(meme_dict[word])
+        contador += 1
+    else:
+        print("Palavra não encontrada")
+        contador += 1
